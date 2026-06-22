@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billing - PawCare Pet Care</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .dash-table-wrap { overflow-x: auto; }
+    .dash-table { width:100%; border-collapse:collapse; font-size:0.9rem; }
+    .dash-table th { text-align:left; padding:12px 14px; border-bottom:2px solid #eee; font-weight:600; color:var(--text-light); font-size:0.8rem; text-transform:uppercase; letter-spacing:0.5px; }
+    .dash-table td { padding:12px 14px; border-bottom:1px solid #f0f0f0; }
+    .dash-table tr:last-child td { border-bottom:none; }
+    .dash-table tr:hover td { background:rgba(45,122,110,0.03); }
+    .inv-num { font-weight:600; color:var(--primary); }
+    .pay-paid { display:inline-block; padding:3px 12px; border-radius:20px; font-size:0.75rem; font-weight:600; background:rgba(45,122,110,0.1); color:var(--primary); }
+    .pay-pending { display:inline-block; padding:3px 12px; border-radius:20px; font-size:0.75rem; font-weight:600; background:rgba(244,162,97,0.15); color:var(--secondary); }
+    .pay-overdue { display:inline-block; padding:3px 12px; border-radius:20px; font-size:0.75rem; font-weight:600; background:rgba(231,111,81,0.12); color:var(--accent); }
+    .pay-refunded { display:inline-block; padding:3px 12px; border-radius:20px; font-size:0.75rem; font-weight:600; background:rgba(45,122,110,0.08); color:var(--text-light); }
+    .dash-toolbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; gap:15px; flex-wrap:wrap; }
+    .dash-search { display:flex; align-items:center; gap:10px; background:var(--bg-alt); padding:8px 16px; border-radius:var(--radius); border:2px solid transparent; transition:border-color var(--transition); }
+    .dash-search:focus-within { border-color:var(--primary); }
+    .dash-search input { border:none; background:none; font-family:inherit; font-size:0.9rem; outline:none; padding:4px 0; min-width:200px; }
+    .dash-search i { color:var(--text-light); }
+    .dash-btn { display:inline-flex; align-items:center; gap:8px; padding:10px 20px; border-radius:50px; font-weight:600; font-size:0.85rem; text-decoration:none; cursor:pointer; border:2px solid transparent; font-family:inherit; transition:all var(--transition); }
+    .dash-btn-primary { background:var(--primary); color:white; border-color:var(--primary); }
+    .dash-btn-primary:hover { background:var(--primary-dark); border-color:var(--primary-dark); transform:translateY(-2px); box-shadow:0 5px 15px rgba(45,122,110,0.3); }
+    .dash-btn-sm { padding:6px 14px; font-size:0.8rem; }
+    .dash-btn-outline { background:transparent; color:var(--primary); border-color:var(--primary); }
+    .dash-btn-outline:hover { background:var(--primary); color:white; }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span><i class="fas fa-phone-alt"></i> <a href="404.html" style="color:inherit;text-decoration:none;">(555) 123-4567</a></span>
+        <span><i class="fas fa-envelope"></i> hello@pawcare.com</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fab fa-instagram"></i></a>
+        <a href="404.html"><i class="fab fa-twitter"></i></a>
+        <a href="404.html"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="logo.webp" alt="PawCare" class="logo-img">
+      </a>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="login.html" class="btn btn-primary header-btn">Sign Out</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="dash-section">
+    <div class="dash-container">
+      <div class="dash-sidebar">
+        <div class="dash-user">
+          <div class="dash-avatar"><img src="pic1 (1).webp" alt="Profile" class="dash-avatar-img"></div>
+          <h4>Dr. Sarah Mitchell</h4>
+          <span>Admin Staff</span>
+        </div>
+        <nav class="dash-nav">
+          <a href="admin-dashboard.html" class="dash-nav-item"><i class="fas fa-home"></i> Overview</a>
+          <a href="admin-appointments.html" class="dash-nav-item"><i class="fas fa-calendar-alt"></i> Appointments</a>
+          <a href="admin-clients.html" class="dash-nav-item"><i class="fas fa-users"></i> Clients</a>
+          <a href="admin-pets.html" class="dash-nav-item"><i class="fas fa-paw"></i> Pets</a>
+          <a href="admin-services.html" class="dash-nav-item"><i class="fas fa-box"></i> Services</a>
+          <a href="admin-billing.html" class="dash-nav-item active"><i class="fas fa-file-invoice-dollar"></i> Billing</a>
+          <a href="admin-settings.html" class="dash-nav-item"><i class="fas fa-cog"></i> Settings</a>
+        </nav>
+        <a href="login.html" class="dash-logout"><i class="fas fa-sign-out-alt"></i> Sign Out</a>
+      </div>
+
+      <div class="dash-main">
+        <div class="dash-header">
+          <h2>Billing</h2>
+          <div class="dash-date">Monday, June 22, 2026</div>
+        </div>
+
+        <div class="dash-toolbar">
+          <div class="dash-search">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Search invoices...">
+          </div>
+          <a href="404.html" class="dash-btn dash-btn-primary"><i class="fas fa-file-invoice"></i> Create Invoice</a>
+        </div>
+
+        <div class="dash-card">
+          <div class="dash-table-wrap">
+            <table class="dash-table">
+              <thead>
+                <tr>
+                  <th>Invoice #</th>
+                  <th>Client</th>
+                  <th>Date</th>
+                  <th>Amount</th>
+                  <th>Payment</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="inv-num">#INV-2026-001</span></td>
+                  <td>Sarah Johnson</td>
+                  <td>Jun 22, 2026</td>
+                  <td>$140.00</td>
+                  <td><span class="pay-paid">Paid</span></td>
+                  <td><a href="404.html" class="dash-btn dash-btn-sm dash-btn-outline">View</a></td>
+                </tr>
+                <tr>
+                  <td><span class="inv-num">#INV-2026-002</span></td>
+                  <td>Mike Thompson</td>
+                  <td>Jun 20, 2026</td>
+                  <td>$80.00</td>
+                  <td><span class="pay-pending">Pending</span></td>
+                  <td><a href="404.html" class="dash-btn dash-btn-sm dash-btn-outline">View</a></td>
+                </tr>
+                <tr>
+                  <td><span class="inv-num">#INV-2026-003</span></td>
+                  <td>Emily Davis</td>
+                  <td>Jun 18, 2026</td>
+                  <td>$175.00</td>
+                  <td><span class="pay-paid">Paid</span></td>
+                  <td><a href="404.html" class="dash-btn dash-btn-sm dash-btn-outline">View</a></td>
+                </tr>
+                <tr>
+                  <td><span class="inv-num">#INV-2026-004</span></td>
+                  <td>James Wilson</td>
+                  <td>Jun 15, 2026</td>
+                  <td>$45.00</td>
+                  <td><span class="pay-overdue">Overdue</span></td>
+                  <td><a href="404.html" class="dash-btn dash-btn-sm dash-btn-outline">View</a></td>
+                </tr>
+                <tr>
+                  <td><span class="inv-num">#INV-2026-005</span></td>
+                  <td>Lisa Brown</td>
+                  <td>Jun 10, 2026</td>
+                  <td>$75.00</td>
+                  <td><span class="pay-refunded">Refunded</span></td>
+                  <td><a href="404.html" class="dash-btn dash-btn-sm dash-btn-outline">View</a></td>
+                </tr>
+                <tr>
+                  <td><span class="inv-num">#INV-2026-006</span></td>
+                  <td>Robert Garcia</td>
+                  <td>Jun 08, 2026</td>
+                  <td>$110.00</td>
+                  <td><span class="pay-pending">Pending</span></td>
+                  <td><a href="404.html" class="dash-btn dash-btn-sm dash-btn-outline">View</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <div class="dash-doodles">
+      <i class="fas fa-paw dash-doodle dd-1"></i>
+      <i class="fas fa-dog dash-doodle dd-2"></i>
+      <i class="fas fa-cat dash-doodle dd-3"></i>
+      <i class="fas fa-bone dash-doodle dd-4"></i>
+      <i class="fas fa-paw dash-doodle dd-5"></i>
+    </div>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - PawCare Pet Care</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span><i class="fas fa-phone-alt"></i> <a href="404.html" style="color:inherit;text-decoration:none;">(555) 123-4567</a></span>
+        <span><i class="fas fa-envelope"></i> hello@pawcare.com</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fab fa-instagram"></i></a>
+        <a href="404.html"><i class="fab fa-twitter"></i></a>
+        <a href="404.html"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="logo.webp" alt="PawCare" class="logo-img">
+      </a>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="btn btn-primary header-btn">Book Now</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1600&q=80');background-size:cover;background-position:center;background-repeat:no-repeat;">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> / Login
+      </div>
+      <h1>Welcome to PawCare</h1>
+      <p>Select your role to get started.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="login-container">
+        <div class="doodle-bg">
+          <svg class="doodle doodle-1" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 8c-4.4 0-8 3.6-8 8s3.6 8 8 8c1.8 0 3.4-.6 4.8-1.6l6.4 6.4c-1 1.4-1.6 3-1.6 4.8 0 4.4 3.6 8 8 8s8-3.6 8-8-3.6-8-8-8c-1.8 0-3.4.6-4.8 1.6l-6.4-6.4c1-1.4 1.6-3 1.6-4.8 0-4.4-3.6-8-8-8z" fill="currentColor"/></svg>
+          <svg class="doodle doodle-2" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 8c-4.4 0-8 3.6-8 8s3.6 8 8 8c1.8 0 3.4-.6 4.8-1.6l6.4 6.4c-1 1.4-1.6 3-1.6 4.8 0 4.4 3.6 8 8 8s8-3.6 8-8-3.6-8-8-8c-1.8 0-3.4.6-4.8 1.6l-6.4-6.4c1-1.4 1.6-3 1.6-4.8 0-4.4-3.6-8-8-8z" fill="currentColor"/></svg>
+          <i class="fas fa-paw doodle doodle-3"></i>
+          <svg class="doodle doodle-4" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 8c-4.4 0-8 3.6-8 8s3.6 8 8 8c1.8 0 3.4-.6 4.8-1.6l6.4 6.4c-1 1.4-1.6 3-1.6 4.8 0 4.4 3.6 8 8 8s8-3.6 8-8-3.6-8-8-8c-1.8 0-3.4.6-4.8 1.6l-6.4-6.4c1-1.4 1.6-3 1.6-4.8 0-4.4-3.6-8-8-8z" fill="currentColor"/></svg>
+          <i class="fas fa-cat doodle doodle-5"></i>
+          <svg class="doodle doodle-6" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 8c-4.4 0-8 3.6-8 8s3.6 8 8 8c1.8 0 3.4-.6 4.8-1.6l6.4 6.4c-1 1.4-1.6 3-1.6 4.8 0 4.4 3.6 8 8 8s8-3.6 8-8-3.6-8-8-8c-1.8 0-3.4.6-4.8 1.6l-6.4-6.4c1-1.4 1.6-3 1.6-4.8 0-4.4-3.6-8-8-8z" fill="currentColor"/></svg>
+          <svg class="doodle doodle-7" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 8c-4.4 0-8 3.6-8 8s3.6 8 8 8c1.8 0 3.4-.6 4.8-1.6l6.4 6.4c-1 1.4-1.6 3-1.6 4.8 0 4.4 3.6 8 8 8s8-3.6 8-8-3.6-8-8-8c-1.8 0-3.4.6-4.8 1.6l-6.4-6.4c1-1.4 1.6-3 1.6-4.8 0-4.4-3.6-8-8-8z" fill="currentColor"/></svg>
+          <i class="fas fa-shield-alt doodle doodle-8"></i>
+        </div>
+        <div class="role-selector" id="roleSelector">
+          <h2>Choose Your Role</h2>
+          <p class="role-subtitle">Tell us who you are to personalize your experience</p>
+          <div class="role-cards">
+            <div class="role-card" data-role="owner">
+              <div class="role-icon"><i class="fas fa-user"></i></div>
+              <h3>Pet Owner</h3>
+              <p>Manage appointments, track vaccinations, and view your pet's care history.</p>
+            </div>
+            <div class="role-card" data-role="admin">
+              <div class="role-icon admin-role-icon"><i class="fas fa-user-tie"></i></div>
+              <h3>Admin Staff</h3>
+              <p>Access staff dashboard, manage bookings, and oversee pet care operations.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="login-form-card" id="loginFormCard">
+          <button class="back-btn" id="backBtn"><i class="fas fa-arrow-left"></i> Back</button>
+          <div class="login-card-inner">
+            <div class="login-avatar" id="loginAvatar">
+              <i class="fas fa-user"></i>
+            </div>
+            <h3 id="loginTitle">Pet Owner Login</h3>
+            <p class="login-subtitle" id="loginSubtitle">Sign in to manage your pet's care</p>
+            <form id="loginForm">
+              <div class="input-group">
+                <i class="fas fa-envelope input-icon"></i>
+                <input type="email" placeholder="Email address" required>
+              </div>
+              <div class="input-group">
+                <input type="password" id="passwordInput" placeholder="Password" required>
+                <i class="fas fa-eye-slash toggle-password" id="togglePassword"></i>
+              </div>
+              <div class="login-options">
+                <label class="checkbox-label">
+                  <input type="checkbox"> Remember me
+                </label>
+                <a href="404.html" class="forgot-link">Forgot Password?</a>
+              </div>
+              <button type="submit" class="btn btn-primary login-submit-btn">Sign In</button>
+            </form>
+            <p class="login-signup">Don't have an account? <a href="404.html">Sign up</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">
+            <img src="logo.webp" alt="PawCare" class="footer-logo-img">
+          </a>
+          <p>Providing premium pet care services since 2012. We treat every pet like family with love, respect, and professional care.</p>
+          <div class="footer-social">
+            <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+            <a href="404.html"><i class="fab fa-instagram"></i></a>
+            <a href="404.html"><i class="fab fa-twitter"></i></a>
+            <a href="404.html"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="404.html">Home</a></li>
+            <li><a href="404.html">About Us</a></li>
+            <li><a href="404.html">Services</a></li>
+            <li><a href="404.html">Blog</a></li>
+            <li><a href="404.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="404.html">Pet Grooming</a></li>
+            <li><a href="404.html">Pet Daycare</a></li>
+            <li><a href="404.html">Pet Boarding</a></li>
+            <li><a href="404.html">Veterinary Care</a></li>
+            <li><a href="404.html">Pet Training</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> 123 Pet Street, New York, NY 10001</li>
+            <li><i class="fas fa-phone-alt"></i> <a href="404.html" style="color:inherit;text-decoration:none;">(555) 123-4567</a></li>
+            <li><i class="fas fa-envelope"></i> hello@pawcare.com</li>
+            <li><i class="fas fa-clock"></i> Mon-Fri: 7:00 AM - 8:00 PM</li>
+            <li><i class="fas fa-clock"></i> Sat-Sun: 9:00 AM - 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 PawCare. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    var roleCards = document.querySelectorAll('.role-card');
+    var roleSelector = document.getElementById('roleSelector');
+    var loginFormCard = document.getElementById('loginFormCard');
+    var backBtn = document.getElementById('backBtn');
+    var loginForm = document.getElementById('loginForm');
+    var loginAvatar = document.getElementById('loginAvatar');
+    var loginTitle = document.getElementById('loginTitle');
+    var loginSubtitle = document.getElementById('loginSubtitle');
+
+    roleCards.forEach(function(card) {
+      card.addEventListener('click', function() {
+        var role = card.getAttribute('data-role');
+        if (role === 'owner') {
+          loginAvatar.innerHTML = '<i class="fas fa-user"></i>';
+          loginAvatar.style.background = 'var(--primary)';
+          loginTitle.textContent = 'Pet Owner Login';
+          loginSubtitle.textContent = 'Sign in to manage your pet\'s care';
+          loginForm.action = 'owner-dashboard.html';
+        } else {
+          loginAvatar.innerHTML = '<i class="fas fa-user-tie"></i>';
+          loginAvatar.style.background = 'var(--secondary)';
+          loginTitle.textContent = 'Admin Staff Login';
+          loginSubtitle.textContent = 'Sign in to access staff tools';
+          loginForm.action = 'admin-dashboard.html';
+        }
+        roleSelector.style.display = 'none';
+        loginFormCard.style.display = 'block';
+        setTimeout(function() { loginFormCard.classList.add('active'); }, 10);
+      });
+    });
+
+    backBtn.addEventListener('click', function() {
+      loginFormCard.classList.remove('active');
+      setTimeout(function() {
+        loginFormCard.style.display = 'none';
+        roleSelector.style.display = 'block';
+      }, 300);
+    });
+
+    var togglePassword = document.getElementById('togglePassword');
+    var passwordInput = document.getElementById('passwordInput');
+    togglePassword.addEventListener('click', function() {
+      if (passwordInput.type === 'password') {
+        passwordInput.type = 'text';
+        togglePassword.classList.remove('fa-eye-slash');
+        togglePassword.classList.add('fa-eye');
+      } else {
+        passwordInput.type = 'password';
+        togglePassword.classList.remove('fa-eye');
+        togglePassword.classList.add('fa-eye-slash');
+      }
+    });
+  </script>
+</body>
+</html>

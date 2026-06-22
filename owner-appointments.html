@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Appointments - PawCare Pet Care</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span><i class="fas fa-phone-alt"></i> <a href="404.html" style="color:inherit;text-decoration:none;">(555) 123-4567</a></span>
+        <span><i class="fas fa-envelope"></i> hello@pawcare.com</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fab fa-instagram"></i></a>
+        <a href="404.html"><i class="fab fa-twitter"></i></a>
+        <a href="404.html"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="logo.webp" alt="PawCare" class="logo-img">
+      </a>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="login.html" class="btn btn-primary header-btn">Sign Out</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="dash-section">
+    <div class="dash-container">
+      <div class="dash-sidebar">
+        <div class="dash-user">
+          <div class="dash-avatar"><img src="pic1 (1).webp" alt="Profile" class="dash-avatar-img"></div>
+          <h4>Sarah Johnson</h4>
+          <span>Pet Owner</span>
+        </div>
+        <nav class="dash-nav">
+          <a href="owner-dashboard.html" class="dash-nav-item"><i class="fas fa-home"></i> Overview</a>
+          <a href="owner-appointments.html" class="dash-nav-item active"><i class="fas fa-calendar-check"></i> Appointments</a>
+          <a href="owner-vaccinations.html" class="dash-nav-item"><i class="fas fa-syringe"></i> Vaccinations</a>
+          <a href="owner-medical-records.html" class="dash-nav-item"><i class="fas fa-file-medical"></i> Medical Records</a>
+          <a href="owner-billing.html" class="dash-nav-item"><i class="fas fa-credit-card"></i> Billing</a>
+          <a href="owner-settings.html" class="dash-nav-item"><i class="fas fa-cog"></i> Settings</a>
+        </nav>
+        <a href="login.html" class="dash-logout"><i class="fas fa-sign-out-alt"></i> Sign Out</a>
+      </div>
+
+      <div class="dash-main">
+        <div class="dash-header">
+          <h2>My Appointments</h2>
+          <div class="dash-date">Monday, June 22, 2026</div>
+        </div>
+
+        <div class="dash-card" style="margin-bottom:25px;">
+          <div class="dash-card-header">
+            <h3>Upcoming Appointments</h3>
+            <a href="404.html" class="dash-card-link"><i class="fas fa-plus"></i> Book New</a>
+          </div>
+          <div style="overflow-x:auto;">
+            <table style="width:100%;border-collapse:collapse;font-size:0.9rem;">
+              <thead>
+                <tr style="background:var(--bg-alt);text-align:left;">
+                  <th style="padding:12px 16px;">Date</th>
+                  <th style="padding:12px 16px;">Time</th>
+                  <th style="padding:12px 16px;">Service</th>
+                  <th style="padding:12px 16px;">Pet</th>
+                  <th style="padding:12px 16px;">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom:1px solid #f0f0f0;">
+                  <td style="padding:14px 16px;">Jun 25, 2026</td>
+                  <td style="padding:14px 16px;">10:00 AM - 11:00 AM</td>
+                  <td style="padding:14px 16px;">Grooming Session</td>
+                  <td style="padding:14px 16px;">Max (Golden Retriever)</td>
+                  <td style="padding:14px 16px;"><span class="appt-status confirmed">Confirmed</span></td>
+                </tr>
+                <tr style="border-bottom:1px solid #f0f0f0;">
+                  <td style="padding:14px 16px;">Jun 28, 2026</td>
+                  <td style="padding:14px 16px;">2:30 PM - 3:30 PM</td>
+                  <td style="padding:14px 16px;">Veterinary Checkup</td>
+                  <td style="padding:14px 16px;">Luna (Persian Cat)</td>
+                  <td style="padding:14px 16px;"><span class="appt-status confirmed">Confirmed</span></td>
+                </tr>
+                <tr style="border-bottom:1px solid #f0f0f0;">
+                  <td style="padding:14px 16px;">Jul 02, 2026</td>
+                  <td style="padding:14px 16px;">9:00 AM - 10:00 AM</td>
+                  <td style="padding:14px 16px;">Dental Cleaning</td>
+                  <td style="padding:14px 16px;">Max (Golden Retriever)</td>
+                  <td style="padding:14px 16px;"><span class="appt-status pending">Pending</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>Past Appointments</h3>
+          </div>
+          <div style="overflow-x:auto;">
+            <table style="width:100%;border-collapse:collapse;font-size:0.9rem;">
+              <thead>
+                <tr style="background:var(--bg-alt);text-align:left;">
+                  <th style="padding:12px 16px;">Date</th>
+                  <th style="padding:12px 16px;">Time</th>
+                  <th style="padding:12px 16px;">Service</th>
+                  <th style="padding:12px 16px;">Pet</th>
+                  <th style="padding:12px 16px;">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom:1px solid #f0f0f0;">
+                  <td style="padding:14px 16px;">Jun 10, 2026</td>
+                  <td style="padding:14px 16px;">11:00 AM - 12:00 PM</td>
+                  <td style="padding:14px 16px;">Vaccination Shot</td>
+                  <td style="padding:14px 16px;">Luna (Persian Cat)</td>
+                  <td style="padding:14px 16px;"><span class="appt-status confirmed">Completed</span></td>
+                </tr>
+                <tr style="border-bottom:1px solid #f0f0f0;">
+                  <td style="padding:14px 16px;">May 28, 2026</td>
+                  <td style="padding:14px 16px;">3:00 PM - 4:00 PM</td>
+                  <td style="padding:14px 16px;">General Checkup</td>
+                  <td style="padding:14px 16px;">Max (Golden Retriever)</td>
+                  <td style="padding:14px 16px;"><span class="appt-status confirmed">Completed</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <div class="dash-doodles">
+      <i class="fas fa-paw dash-doodle dd-1"></i>
+      <i class="fas fa-dog dash-doodle dd-2"></i>
+      <i class="fas fa-cat dash-doodle dd-3"></i>
+      <i class="fas fa-bone dash-doodle dd-4"></i>
+      <i class="fas fa-paw dash-doodle dd-5"></i>
+    </div>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>

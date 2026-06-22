@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Dashboard - PawCare Pet Care</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash-themed">
+
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span><i class="fas fa-phone-alt"></i> <a href="404.html" style="color:inherit;text-decoration:none;">(555) 123-4567</a></span>
+        <span><i class="fas fa-envelope"></i> hello@pawcare.com</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fab fa-instagram"></i></a>
+        <a href="404.html"><i class="fab fa-twitter"></i></a>
+        <a href="404.html"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="logo.webp" alt="PawCare" class="logo-img">
+      </a>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="login.html" class="btn btn-primary header-btn">Sign Out</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="dash-section">
+    <div class="dash-container">
+      <div class="dash-sidebar">
+        <div class="dash-user">
+          <div class="dash-avatar"><img src="pic1 (1).webp" alt="Profile" class="dash-avatar-img"></div>
+          <h4>Dr. Sarah Mitchell</h4>
+          <span>Admin Staff</span>
+        </div>
+        <nav class="dash-nav">
+          <a href="admin-dashboard.html" class="dash-nav-item active"><i class="fas fa-home"></i> Overview</a>
+          <a href="admin-appointments.html" class="dash-nav-item"><i class="fas fa-calendar-alt"></i> Appointments</a>
+          <a href="admin-clients.html" class="dash-nav-item"><i class="fas fa-users"></i> Clients</a>
+          <a href="admin-pets.html" class="dash-nav-item"><i class="fas fa-paw"></i> Pets</a>
+          <a href="admin-services.html" class="dash-nav-item"><i class="fas fa-box"></i> Services</a>
+          <a href="admin-billing.html" class="dash-nav-item"><i class="fas fa-file-invoice-dollar"></i> Billing</a>
+          <a href="admin-settings.html" class="dash-nav-item"><i class="fas fa-cog"></i> Settings</a>
+        </nav>
+        <a href="login.html" class="dash-logout"><i class="fas fa-sign-out-alt"></i> Sign Out</a>
+      </div>
+
+      <div class="dash-main">
+        <div class="dash-header">
+          <h2>Staff Dashboard</h2>
+          <div class="dash-date">Monday, June 22, 2026</div>
+        </div>
+
+        <div class="dash-stats">
+          <div class="dash-stat-card">
+            <div class="dash-stat-icon" style="background:rgba(45,122,110,0.15);color:var(--primary);"><i class="fas fa-calendar-check"></i></div>
+            <div class="dash-stat-info">
+              <span class="dash-stat-number">12</span>
+              <span class="dash-stat-label">Today's Appointments</span>
+            </div>
+          </div>
+          <div class="dash-stat-card">
+            <div class="dash-stat-icon" style="background:rgba(244,162,97,0.15);color:var(--secondary);"><i class="fas fa-users"></i></div>
+            <div class="dash-stat-info">
+              <span class="dash-stat-number">48</span>
+              <span class="dash-stat-label">Active Clients</span>
+            </div>
+          </div>
+          <div class="dash-stat-card">
+            <div class="dash-stat-icon" style="background:rgba(231,111,81,0.15);color:var(--accent);"><i class="fas fa-paw"></i></div>
+            <div class="dash-stat-info">
+              <span class="dash-stat-number">64</span>
+              <span class="dash-stat-label">Registered Pets</span>
+            </div>
+          </div>
+          <div class="dash-stat-card">
+            <div class="dash-stat-icon" style="background:rgba(45,122,110,0.15);color:var(--primary);"><i class="fas fa-dollar-sign"></i></div>
+            <div class="dash-stat-info">
+              <span class="dash-stat-number">$3,240</span>
+              <span class="dash-stat-label">Today's Revenue</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dash-grid">
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h3>Today's Schedule</h3>
+              <a href="404.html" class="dash-card-link">View All</a>
+            </div>
+            <div class="dash-appointment">
+              <div class="appt-date">
+                <span class="appt-day">09</span>
+                <span class="appt-month">AM</span>
+              </div>
+              <div class="appt-info">
+                <h4>Grooming - Max</h4>
+                <p><i class="fas fa-user"></i> Sarah Johnson</p>
+                <span class="appt-status">Checked In</span>
+              </div>
+            </div>
+            <div class="dash-appointment">
+              <div class="appt-date">
+                <span class="appt-day">10</span>
+                <span class="appt-month">AM</span>
+              </div>
+              <div class="appt-info">
+                <h4>Vet Checkup - Luna</h4>
+                <p><i class="fas fa-user"></i> Sarah Johnson</p>
+                <span class="appt-status confirmed">Confirmed</span>
+              </div>
+            </div>
+            <div class="dash-appointment">
+              <div class="appt-date">
+                <span class="appt-day">02</span>
+                <span class="appt-month">PM</span>
+              </div>
+              <div class="appt-info">
+                <h4>Training - Rocky</h4>
+                <p><i class="fas fa-user"></i> Mike Thompson</p>
+                <span class="appt-status pending">Pending</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h3>Recent Activity</h3>
+              <a href="404.html" class="dash-card-link">View All</a>
+            </div>
+            <div class="dash-activity">
+              <div class="activity-item">
+                <div class="activity-dot"></div>
+                <div class="activity-info">
+                  <p>New client registered: <strong>Mike Thompson</strong></p>
+                  <span>10 minutes ago</span>
+                </div>
+              </div>
+              <div class="activity-item">
+                <div class="activity-dot" style="background:var(--secondary);"></div>
+                <div class="activity-info">
+                  <p>Appointment completed: <strong>Grooming - Max</strong></p>
+                  <span>1 hour ago</span>
+                </div>
+              </div>
+              <div class="activity-item">
+                <div class="activity-dot" style="background:var(--accent);"></div>
+                <div class="activity-info">
+                  <p>Payment received: <strong>$85.00</strong></p>
+                  <span>2 hours ago</span>
+                </div>
+              </div>
+              <div class="activity-item">
+                <div class="activity-dot" style="background:var(--primary);"></div>
+                <div class="activity-info">
+                  <p>Vaccination record updated for <strong>Luna</strong></p>
+                  <span>3 hours ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dash-grid-3" style="margin-top:25px;">
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h3>Staff on Duty</h3>
+            </div>
+            <div class="dash-staff-item">
+              <div class="staff-avatar pink-bg"><i class="fas fa-user-md"></i></div>
+              <div class="staff-info">
+                <h4>Dr. Sarah Mitchell</h4>
+                <span>Veterinarian <span class="staff-status on">On Duty</span></span>
+              </div>
+            </div>
+            <div class="dash-staff-item">
+              <div class="staff-avatar green-bg"><i class="fas fa-user"></i></div>
+              <div class="staff-info">
+                <h4>James Rodriguez</h4>
+                <span>Groomer <span class="staff-status on">On Duty</span></span>
+              </div>
+            </div>
+            <div class="dash-staff-item">
+              <div class="staff-avatar" style="background:rgba(150,150,150,0.15);color:#999;"><i class="fas fa-user"></i></div>
+              <div class="staff-info">
+                <h4>Emily Chen</h4>
+                <span>Trainer <span class="staff-status off">Off Duty</span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h3>Upcoming Bookings</h3>
+              <a href="404.html" class="dash-card-link">View All</a>
+            </div>
+            <div class="dash-booking">
+              <p><strong>10:00 AM</strong> — Vet Checkup (Luna)</p>
+              <p><strong>11:30 AM</strong> — Grooming (Rocky)</p>
+              <p><strong>2:00 PM</strong> — Training Session (Bella)</p>
+              <p><strong>3:30 PM</strong> — Daycare Drop-off (Charlie)</p>
+            </div>
+          </div>
+
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h3>Revenue Overview</h3>
+            </div>
+            <div class="dash-revenue">
+              <div class="rev-item">
+                <span class="rev-label">Today</span>
+                <span class="rev-value pink-text">$3,240</span>
+              </div>
+              <div class="rev-item">
+                <span class="rev-label">This Week</span>
+                <span class="rev-value green-text">$18,500</span>
+              </div>
+              <div class="rev-item">
+                <span class="rev-label">This Month</span>
+                <span class="rev-value pink-text">$72,800</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dash-card" style="margin-top:25px;">
+          <div class="dash-card-header">
+            <h3>Quick Actions</h3>
+          </div>
+          <div class="dash-actions">
+            <a href="admin-appointments.html" class="dash-action-btn"><i class="fas fa-plus"></i> New Appointment</a>
+            <a href="admin-clients.html" class="dash-action-btn"><i class="fas fa-user-plus"></i> Add Client</a>
+            <a href="admin-pets.html" class="dash-action-btn"><i class="fas fa-paw"></i> Register Pet</a>
+            <a href="admin-billing.html" class="dash-action-btn"><i class="fas fa-file-invoice"></i> Create Invoice</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="dash-doodles">
+      <i class="fas fa-paw dash-doodle dd-1"></i>
+      <i class="fas fa-dog dash-doodle dd-2"></i>
+      <i class="fas fa-cat dash-doodle dd-3"></i>
+      <i class="fas fa-bone dash-doodle dd-4"></i>
+      <i class="fas fa-paw dash-doodle dd-5"></i>
+    </div>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

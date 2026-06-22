@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PawCare - Premium Pet Care Services</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span><i class="fas fa-phone-alt"></i> <a href="404.html" style="color:inherit;text-decoration:none;">(555) 123-4567</a></span>
+        <span><i class="fas fa-envelope"></i> hello@pawcare.com</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fab fa-instagram"></i></a>
+        <a href="404.html"><i class="fab fa-twitter"></i></a>
+        <a href="404.html"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="logo.webp" alt="PawCare" class="logo-img">
+      </a>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="header-login-icon" title="Login"><i class="fas fa-user"></i></a>
+        <i class="fas fa-bone header-bone-icon"></i>
+        <a href="contact.html" class="btn btn-primary header-btn">Book Now</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-slider" id="heroSlider">
+      <div class="hero-slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('home1.webp');">
+        <div class="container">
+          <span class="hero-tag">Welcome to PawCare</span>
+          <h1>Loving Care for Your Furry Family Members</h1>
+          <p>Professional pet care services tailored to keep your pets happy, healthy, and thriving.</p>
+          <div class="hero-btns">
+            <a href="services.html" class="btn btn-primary">Our Services</a>
+            <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('home2.webp');">
+        <div class="container">
+          <span class="hero-tag">Expert Grooming</span>
+          <h1>Professional Pet Grooming Services</h1>
+          <p>From baths to breedspecific cuts, our expert groomers keep your pets looking and feeling their best.</p>
+          <div class="hero-btns">
+            <a href="services.html" class="btn btn-primary">View Services</a>
+            <a href="contact.html" class="btn btn-outline">Book Appointment</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('home3.webp');">
+        <div class="container">
+          <span class="hero-tag">Boarding & Daycare</span>
+          <h1>Safe & Fun Pet Boarding Facility</h1>
+          <p>A home away from home. Your pets will enjoy comfortable stays with roundtheclock care and attention.</p>
+          <div class="hero-btns">
+            <a href="services.html" class="btn btn-primary">Learn More</a>
+            <a href="contact.html" class="btn btn-outline">Schedule a Tour</a>
+          </div>
+        </div>
+      </div>
+      <button class="slider-arrow slider-arrow-prev" id="sliderPrev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+      <button class="slider-arrow slider-arrow-next" id="sliderNext" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+  </section>
+
+  <section class="features section">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Certified Professionals</h3>
+          <p>Our team consists of certified veterinarians and trained pet care specialists.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3>24/7 Care Available</h3>
+          <p>Roundtheclock monitoring and care for boarding pets with dedicated staff.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3>Loving Environment</h3>
+          <p>We treat every pet like family with a warm, safe, and engaging atmosphere.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-award"></i>
+          </div>
+          <h3>5-Star Rated</h3>
+          <p>Rated excellent by thousands of happy pet parents in our community.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="images (8).webp" alt="Happy pets at PawCare">
+          <div class="about-experience">
+            <span class="exp-number">12+</span>
+            <span class="exp-text">Years of Experience</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-tag">About Us</span>
+          <h2>Where Every Pet Gets the Love They Deserve</h2>
+          <p>At PawCare, we believe pets are family. Founded in 2012 by Dr. Sarah Mitchell, our facility has grown from a small clinic into a fullservice pet care center offering grooming, boarding, daycare, and veterinary services under one roof.</p>
+          <p>Our team of 30+ passionate pet lovers works tirelessly to ensure every animal in our care feels safe, loved, and happy. We use only the highest quality products and follow best practices in animal care.</p>
+          <ul class="about-list">
+            <li><i class="fas fa-check-circle"></i> State-of-the-art facility</li>
+            <li><i class="fas fa-check-circle"></i> Experienced & certified staff</li>
+            <li><i class="fas fa-check-circle"></i> Personalized care plans</li>
+            <li><i class="fas fa-check-circle"></i> Clean & sanitized environment</li>
+          </ul>
+          <a href="about.html" class="btn btn-primary">Learn More About Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Services</span>
+        <h2>Comprehensive Pet Care Solutions</h2>
+        <p>From routine checkups to luxury boarding, we offer everything your pet needs under one roof.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-img">
+            <img src="images.webp" alt="Pet Grooming">
+            <div class="service-icon"><i class="fas fa-cut"></i></div>
+          </div>
+          <div class="service-info">
+            <h3>Pet Grooming</h3>
+            <p>Full-service grooming including baths, haircuts, nail trimming, and ear cleaning for all breeds.</p>
+            <a href="404.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img">
+            <img src="images_1.webp" alt="Pet Daycare">
+            <div class="service-icon"><i class="fas fa-calendar-day"></i></div>
+          </div>
+          <div class="service-info">
+            <h3>Pet Daycare</h3>
+            <p>Supervised play, socialization, and activities in a safe, engaging environment for your pets.</p>
+            <a href="404.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img">
+            <img src="images_2.webp" alt="Pet Boarding">
+            <div class="service-icon"><i class="fas fa-home"></i></div>
+          </div>
+          <div class="service-info">
+            <h3>Pet Boarding</h3>
+            <p>Comfortable overnight stays with cozy accommodations, regular exercise, and plenty of affection.</p>
+            <a href="404.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img">
+            <img src="images_3.webp" alt="Veterinary Care">
+            <div class="service-icon"><i class="fas fa-stethoscope"></i></div>
+          </div>
+          <div class="service-info">
+            <h3>Veterinary Care</h3>
+            <p>Comprehensive health checkups, vaccinations, dental care, and wellness treatments for your pets.</p>
+            <a href="404.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img">
+            <img src="images_4.webp" alt="Pet Training">
+            <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+          </div>
+          <div class="service-info">
+            <h3>Pet Training</h3>
+            <p>Obedience training, behavioral modification, and socialization classes for dogs of all ages.</p>
+            <a href="404.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img">
+            <img src="images_5.webp" alt="Pet Walking">
+            <div class="service-icon"><i class="fas fa-walking"></i></div>
+          </div>
+          <div class="service-info">
+            <h3>Pet Walking</h3>
+            <p>Regular exercise walks for your pets, customized to their energy levels and needs.</p>
+            <a href="404.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number" data-target="12000">0</span>
+          <span class="stat-label">Happy Pets</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="30">0</span>
+          <span class="stat-label">Expert Staff</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="15">0</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="98">0</span>
+          <span class="stat-label">% Satisfaction</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="team section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Team</span>
+        <h2>Meet Our Pet Care Experts</h2>
+        <p>Dedicated professionals who are passionate about providing the best care for your beloved pets.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-img">
+            <img src="photo1 (1).webp" alt="Dr. Sarah Mitchell">
+          </div>
+          <div class="team-info">
+            <h3>Dr. Sarah Mitchell</h3>
+            <span>Founder & Lead Veterinarian</span>
+            <p>With over 15 years of experience, Dr. Mitchell founded PawCare with a vision to create a holistic pet care experience.</p>
+            <div class="team-social">
+              <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+              <a href="404.html"><i class="fab fa-twitter"></i></a>
+              <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-img">
+            <img src="photo 2.webp" alt="James Rodriguez">
+          </div>
+          <div class="team-info">
+            <h3>James Rodriguez</h3>
+            <span>Head Groomer</span>
+            <p>James brings 10 years of professional grooming experience and is certified in breed-specific styling techniques.</p>
+            <div class="team-social">
+              <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+              <a href="404.html"><i class="fab fa-twitter"></i></a>
+              <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-img">
+            <img src="photo 3.webp" alt="Emily Chen">
+          </div>
+          <div class="team-info">
+            <h3>Emily Chen</h3>
+            <span>Pet Behaviorist & Trainer</span>
+            <p>Emily specializes in positive reinforcement training and has helped hundreds of pets overcome behavioral challenges.</p>
+            <div class="team-social">
+              <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+              <a href="404.html"><i class="fab fa-twitter"></i></a>
+              <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2>What Pet Parents Say About Us</h2>
+        <p>Hear from our happy customers about their experience with PawCare.</p>
+      </div>
+      <div class="testimonials-slider" id="testimonialsSlider">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"PawCare is absolutely amazing! They took such wonderful care of my golden retriever Max during our weeklong vacation. The daily photo updates gave us so much peace of mind. Highly recommend!"</p>
+            <div class="testimonial-author">
+              <img src="pic1 (1).webp" alt="Sarah Johnson">
+              <div>
+                <h4>Sarah Johnson</h4>
+                <span>Golden Retriever Parent</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"The grooming service at PawCare is top-notch! My Persian cat Oliver always looks like a million bucks after his appointments. The staff is gentle and patient with him. Five stars!"</p>
+            <div class="testimonial-author">
+              <img src="pic1 (2).webp" alt="Michael Brown">
+              <div>
+                <h4>Michael Brown</h4>
+                <span>Persian Cat Parent</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"I was nervous about leaving my rescue dog Luna at a daycare, but the team at PawCare made her feel right at home. She comes back tired and happy every time. Best decision ever!"</p>
+            <div class="testimonial-author">
+              <img src="pic1 (3).webp" alt="Jessica Martinez">
+              <div>
+                <h4>Jessica Martinez</h4>
+                <span>Rescue Dog Parent</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-nav">
+          <button class="testimonial-btn prev" id="testPrev"><i class="fas fa-chevron-left"></i></button>
+          <div class="testimonial-dots" id="testDots"></div>
+          <button class="testimonial-btn next" id="testNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gallery</span>
+        <h2>Happy Pets at PawCare</h2>
+        <p>A glimpse into the joy and love shared at our facility every day.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="dog2.webp" alt="Happy dog"></div>
+        <div class="gallery-item"><img src="cat2.webp" alt="Cute cat"></div>
+        <div class="gallery-item"><img src="dog3.webp" alt="Puppy playing"></div>
+        <div class="gallery-item"><img src="cat3.webp" alt="Cat relaxing"></div>
+        <div class="gallery-item"><img src="dog4.webp" alt="Dog and cat together"></div>
+        <div class="gallery-item"><img src="dog5.webp" alt="Pet grooming"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Ready to Give Your Pet the Best Care?</h2>
+        <p>Schedule a visit or book a service today. Your pet's happiness is just a click away!</p>
+        <div class="cta-btns">
+          <a href="contact.html" class="btn btn-primary btn-large">Book an Appointment</a>
+          <a href="404.html" class="btn btn-outline btn-large"><i class="fas fa-phone-alt"></i> (555) 123-4567</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blog section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Blog</span>
+        <h2>Latest Pet Care Tips & News</h2>
+        <p>Expert advice and insights to help you take better care of your furry friends.</p>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="dog1.webp" alt="Dog care tips">
+            <span class="blog-date">June 15, 2026</span>
+          </div>
+          <div class="blog-info">
+            <span class="blog-category">Health</span>
+            <h3>Summer Pet Care: Keeping Your Dog Cool and Safe</h3>
+            <p>Essential tips for protecting your furry friend during the hot summer months, from hydration to paw care.</p>
+            <a href="404.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="cat1.webp" alt="Cat behavior">
+            <span class="blog-date">June 8, 2026</span>
+          </div>
+          <div class="blog-info">
+            <span class="blog-category">Behavior</span>
+            <h3>Understanding Your Cat's Body Language</h3>
+            <p>Learn to decode your feline friend's tail movements, ear positions, and vocalizations to strengthen your bond.</p>
+            <a href="404.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="veg.webp">
+            <span class="blog-date">May 28, 2026</span>
+          </div>
+          <div class="blog-info">
+            <span class="blog-category">Nutrition</span>
+            <h3>10 Superfoods That Are Great for Your Pet</h3>
+            <p>Discover nutrient-packed foods that can boost your pet's immune system and overall health naturally.</p>
+            <a href="404.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-content">
+        <div class="newsletter-text">
+          <h3>Subscribe to Our Newsletter</h3>
+          <p>Get pet care tips, special offers, and updates delivered to your inbox.</p>
+        </div>
+        <form class="newsletter-form" action="404.html">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">
+            <img src="logo.webp" alt="PawCare" class="footer-logo-img">
+          </a>
+          <p>Providing premium pet care services since 2012. We treat every pet like family with love, respect, and professional care.</p>
+          <div class="footer-social">
+            <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+            <a href="404.html"><i class="fab fa-instagram"></i></a>
+            <a href="404.html"><i class="fab fa-twitter"></i></a>
+            <a href="404.html"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="404.html">Home</a></li>
+            <li><a href="404.html">About Us</a></li>
+            <li><a href="404.html">Services</a></li>
+            <li><a href="404.html">Blog</a></li>
+            <li><a href="404.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="404.html">Pet Grooming</a></li>
+            <li><a href="404.html">Pet Daycare</a></li>
+            <li><a href="404.html">Pet Boarding</a></li>
+            <li><a href="404.html">Veterinary Care</a></li>
+            <li><a href="404.html">Pet Training</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> 123 Pet Street, New York, NY 10001</li>
+            <li><i class="fas fa-phone-alt"></i> <a href="404.html" style="color:inherit;text-decoration:none;">(555) 123-4567</a></li>
+            <li><i class="fas fa-envelope"></i> hello@pawcare.com</li>
+            <li><i class="fas fa-clock"></i> Mon-Fri: 7:00 AM - 8:00 PM</li>
+            <li><i class="fas fa-clock"></i> Sat-Sun: 9:00 AM - 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 PawCare. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
